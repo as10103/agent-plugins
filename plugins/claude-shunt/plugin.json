@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "claude-shunt",
+  "displayName": "Claude Shunt",
+  "version": "1.0.0",
+  "description": "Cuts Claude token usage by routing large untargeted file reads (>350 lines) and repetitive boilerplate generation to Flash subagents. Auto-activates only on claude-* models.",
+  "repository": "https://github.com/as10103/agent-plugins",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Summarize how the main modules interact across the large files in this repo",
+    "Generate unit tests for this module matching our existing test file conventions",
+    "Trace the data flow across these large files without loading raw code into context"
+  ]
+}

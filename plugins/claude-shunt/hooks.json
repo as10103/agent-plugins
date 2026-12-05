@@ -1,0 +1,26 @@
+{
+  "claude-shunt-read-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "read_file|view_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/check_read_hook.py",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/check_read_hook.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
