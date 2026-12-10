@@ -20,6 +20,16 @@
             "timeout": 5
           }
         ]
+      },
+      {
+        "matcher": "invoke_subagent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/check_read_hook.py",
+            "timeout": 5
+          }
+        ]
       }
     ]
   }
